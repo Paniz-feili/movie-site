@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1 class="logo">IMDb</h1>
+
+        <input class="search-box" type="search" placeholder="Search IMDb">
+
+        <div class="genres-container">
+            <button class="genres-btn" type="button">Genres ▾</button>
+            <div class="genres-menu"></div>
+        </div>
+    </header>
+
+    <main id="home-page">
+
+        <section class="hero-section">
+            <div class="hero-poster">
+                <img class="hero-image" src="images/hero.jpg" alt="Dune Part Two">
+            </div>
+
+            <div class="hero-content">
+                <h2 class="movie-title">Dune: Part Two</h2>
+
+                <div class="movie-genres">
+                    <p class="genre">Action</p>
+                    <p class="genre">Adventure</p>
+                    <p class="genre">Drama</p>
+                </div>
+
+                <p class="hero-description">
+                    Paul Atreides unites with Chani and the Fremen while
+                    seeking revenge against the conspirators who destroyed
+                    his family.
+                </p>
+
+                <p class="movie-status">In theaters</p>
+            </div>
+
+            <div class="hero-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </section>
+
+        <section class="popular-movies">
+
+            <h2>Popular Movies</h2>
+
+            <div class="movie-grid"></div>
+
+        </section>
+
+    </main>
+
+    <main id="details-page" class="details-page" hidden>
+
+        <button class="back-button" type="button">
+            ← Back to Movies
+        </button>
+
+        <div class="details-content"></div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
